@@ -1,0 +1,37 @@
+{
+  "model": "Upgrade-Rollback-Readiness-Score",
+  "input": {
+    "name": "float_input",
+    "dtype": "float32",
+    "shape": [
+      "any",
+      10
+    ],
+    "features": [
+      "rollback_script_coverage",
+      "rollback_drill_success_rate",
+      "signer_quorum_availability",
+      "emergency_path_clarity",
+      "timelock_flexibility",
+      "canary_rollout_coverage",
+      "post_upgrade_monitoring_quality",
+      "dependency_change_complexity",
+      "governance_delay_norm",
+      "rollback_state_snapshot_quality"
+    ]
+  },
+  "output": {
+    "name": "variable",
+    "shape": [
+      "any",
+      5
+    ],
+    "columns": [
+      "rollback_readiness_score",
+      "estimated_rollback_minutes",
+      "action_id",
+      "confidence",
+      "reason_code_id"
+    ]
+  }
+}
